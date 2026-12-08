@@ -414,7 +414,10 @@
     text-align: center;
     }
     .header-section-3 {
-    padding-bottom:0px;}
+    padding-bottom:0px;
+    background-position: top;
+    background-size: contain;
+    }
     .header-section-3 .part-1 .sub-title {
     font-size: 16px;
     font-weight: 400;

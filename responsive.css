@@ -258,7 +258,7 @@
         margin: 29px 0 0px 0;
     }
     .header-section-3 .part-1 .btn-form {
-        margin-top: 60px;
+        margin-top: 40px;
     }
     .header-section-3 .part-1 .award {
         display:none;
@@ -416,24 +416,24 @@
     .header-section-3 {
     padding-bottom:0px;
     background-position: top;
-    background-size: contain;
+    background-size: cover;
+    padding-bottom: 28px;
     }
     .header-section-3 .part-1 .sub-title {
     font-size: 16px;
     font-weight: 400;
-    color: rgba(255, 255, 255, 1);
+    color: rgb(200 54 33);
     margin-top: 12px;
-    line-height: 40px;
+    line-height: 0;
 }
 .header-section-3 .part-1 .title .light {
     color: #8ed1ff;
-    
     font-weight: 500;
-    font-size: 45px;
+    font-size: 25px;
 }
 .title span {
     color: #fff;
-    font-size: 47px;
+    font-size: 25px;
 }
 }
 

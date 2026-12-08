@@ -384,6 +384,7 @@
 }
 
 @media (max-width: 767px) {
+    .header-section-3 .part-1 .title { margin-top: 0 !important;}
     .features-section-12 .each-content h4,
     .features-section-12 .each-content p {
         text-align: center !important;
